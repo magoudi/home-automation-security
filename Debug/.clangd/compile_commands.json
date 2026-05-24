@@ -1,0 +1,22 @@
+[
+   {
+      "directory" : "/Users/youssefmekhail/Downloads/blinky/Debug",
+      "command"   : "clang++ -I\"/Users/youssefmekhail/ti/TivaWare_C_Series-2.2.0.295/driverlib\" -I\"/Users/youssefmekhail/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"/Applications/ti/ccs2050/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"/Applications/ti/ccs2050/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"/Applications/ti/ccs2050/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"/Applications/ti/ccs2050/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "/Users/youssefmekhail/Downloads/blinky/main.c"
+   },
+   {
+      "directory" : "/Users/youssefmekhail/Downloads/blinky/Debug",
+      "command"   : "clang++ -I\"/Users/youssefmekhail/ti/TivaWare_C_Series-2.2.0.295/driverlib\" -I\"/Users/youssefmekhail/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"/Applications/ti/ccs2050/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"/Applications/ti/ccs2050/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"/Applications/ti/ccs2050/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"/Applications/ti/ccs2050/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "/Users/youssefmekhail/Downloads/blinky/startup_ccs.c"
+   },
+   {
+      "directory" : "/Users/youssefmekhail/Downloads/blinky/Debug",
+      "command"   : "clang++ -I\"/Users/youssefmekhail/ti/TivaWare_C_Series-2.2.0.295/driverlib\" -I\"/Users/youssefmekhail/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"/Applications/ti/ccs2050/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"/Applications/ti/ccs2050/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"/Applications/ti/ccs2050/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"/Applications/ti/ccs2050/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "/Users/youssefmekhail/Downloads/blinky/uartstdio.c"
+   },
+   {
+      "directory" : "/Users/youssefmekhail/Downloads/blinky/Debug",
+      "command"   : "clang++ -I\"/Users/youssefmekhail/ti/TivaWare_C_Series-2.2.0.295/driverlib\" -I\"/Users/youssefmekhail/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"/Applications/ti/ccs2050/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"/Applications/ti/ccs2050/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"/Applications/ti/ccs2050/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"/Applications/ti/ccs2050/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "/Users/youssefmekhail/Downloads/blinky/ustdlib.c"
+   }
+]

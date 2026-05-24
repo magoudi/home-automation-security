@@ -1,0 +1,8 @@
+"./main.o"
+"./startup_ccs.o"
+"./uartstdio.o"
+"./ustdlib.o"
+"../blinky_ccs.cmd"
+"../driverlib.lib"
+-l"/Users/youssefmekhail/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug/driverlib.lib"
+-llibc.a
